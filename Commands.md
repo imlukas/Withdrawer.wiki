@@ -1,4 +1,4 @@
-## Commands
+Here you have the available commands.
 
  - withdrawer help - shows the commands for the plugin.
  - withdrawer toggle (toggle-type) - toggles a feature.
