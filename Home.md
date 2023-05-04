@@ -4,6 +4,6 @@ This wiki will contain some of the core information you might need to get starte
 
 ## Contents
 
-* [Commands]
+* [[Commands]](https://github.com/imlukas/Withdrawer/wiki/Commands)
 * [Permissions]
 * [API Usage]
