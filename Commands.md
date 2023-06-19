@@ -1,8 +1,11 @@
-Here you have the available commands.
+### Admin commands
 
  - withdrawer help - shows the commands for the plugin.
  - withdrawer toggle (toggle-type) - toggles a feature.
- - withdrawer reload - reloads the plguin.
+ - withdrawer reload - reloads the plugin.
+
+### General commands
+
  - withdraw/wd (item-type) (value) - gives you an item based on the type with the specific value.
    - withdraw/wd (item-type) (value) [amount] - gives you x(amount) of the item with the specified value.
  - withdraw money (value) [amount] [economy-type] - give you x(amount) of a money item for that specific economy.
