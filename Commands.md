@@ -7,3 +7,4 @@ Here you have the available commands.
    - withdraw/wd (item-type) (value) [amount] - gives you x(amount) of the item with the specified value.
  - withdraw money (value) [amount] [economy-type] - give you x(amount) of a money item for that specific economy.
  - gift (item-type) (player) (value) [amount] - gives x(amount) of the item with the specified value to a player, the value is deducted from you.
+ - give (item-type) (player) (value) [amount] - gives x(amount) of the item with the specified value to a player, the value is not deducted from you, can be used from console.
