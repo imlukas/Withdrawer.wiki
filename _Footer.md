@@ -1,1 +1,1 @@
-<p align="center">For any extra info that's not here join the support discord server!</p>
+<p align="center">For any extra info that's not here join the support [discord](https://discord.com/invite/mCMTT3Pg9B) server!</p>
