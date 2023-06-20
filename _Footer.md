@@ -1,1 +1,1 @@
-123
+<p align="center">For any extra info that's not here join the support discord server!</p>
